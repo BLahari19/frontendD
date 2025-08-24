@@ -1,0 +1,10 @@
+/* src/App.css */
+h1 {
+  color: rgb(238, 13, 13);
+  font-size: 3rem;
+  text-align: center;
+  margin-top: 3rem;
+}
+body{
+     background-color: yellow;
+}
